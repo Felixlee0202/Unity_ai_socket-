@@ -34,14 +34,23 @@ AI-Gesture-Unity-Socket-Demo
 └── README.md
 
 System Architecture:
+
 Webcam
+
    ↓
+   
 Python AI Gesture Recognition
+
    ↓
+   
 TCP Socket Communication
+
    ↓
+   
 Unity Client
+
    ↓
+   
 Game Object Reaction / Console Output
 
 How to run:
